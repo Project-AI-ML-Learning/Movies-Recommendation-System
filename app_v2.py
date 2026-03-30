@@ -70,7 +70,7 @@ st.markdown("""
 .hero {
     position: relative;
     text-align: center;
-    padding: 70px 20px 50px;
+    padding: 24px 20px 16px;
     background: linear-gradient(180deg, rgba(229,9,20,0.15) 0%, transparent 100%);
     overflow: hidden;
 }
@@ -85,21 +85,21 @@ st.markdown("""
 
 .hero-eyebrow {
     font-family: 'DM Sans', sans-serif;
-    font-size: 11px;
+    font-size: 10px;
     font-weight: 600;
     letter-spacing: 4px;
     text-transform: uppercase;
     color: #e50914;
-    margin-bottom: 16px;
+    margin-bottom: 6px;
 }
 
 .hero-title {
     font-family: 'Bebas Neue', sans-serif;
-    font-size: clamp(64px, 10vw, 120px);
+    font-size: clamp(40px, 6vw, 72px);
     color: #ffffff;
     line-height: 0.9;
     letter-spacing: 2px;
-    margin-bottom: 8px;
+    margin-bottom: 4px;
     text-shadow: 0 0 80px rgba(229,9,20,0.4);
 }
 
@@ -108,18 +108,18 @@ st.markdown("""
 }
 
 .hero-subtitle {
-    font-size: 16px;
+    font-size: 13px;
     color: rgba(255,255,255,0.45);
     font-weight: 300;
     letter-spacing: 0.5px;
-    margin-top: 16px;
+    margin-top: 6px;
 }
 
 /* ── Main Content ── */
 .main-content {
     max-width: 860px;
     margin: 0 auto;
-    padding: 50px 24px 80px;
+    padding: 20px 24px 60px;
     position: relative;
     z-index: 1;
 }
@@ -312,10 +312,10 @@ st.markdown("""
     display: flex;
     justify-content: center;
     gap: 48px;
-    padding: 28px 0;
+    padding: 16px 0;
     border-top: 1px solid rgba(255,255,255,0.06);
     border-bottom: 1px solid rgba(255,255,255,0.06);
-    margin-bottom: 48px;
+    margin-bottom: 20px;
 }
 
 .stat-item { text-align: center; }
